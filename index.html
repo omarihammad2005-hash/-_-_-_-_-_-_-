@@ -1,0 +1,2070 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="haven">
+  <title>المحرّمات من النساء — التربية الإسلامية (الصف الحادي عشر)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Haven Palette */
+      --background: #f5f6f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #e3ebe2;
+      --surface-container-high: #dbe2dd;
+
+      /* Ink */
+      --on-surface: #23272a;
+      --on-surface-variant: #5c6468;
+
+      /* Rules */
+      --outline: #c9d0cc;
+      --outline-variant: #dde2df;
+
+      /* Accents */
+      --primary: #3c5a6e;
+      --on-primary: #ffffff;
+      --primary-container: #e2e9ee;
+      --on-primary-container: #2a4152;
+      --secondary: #4f6b53;
+      --tertiary: #5f7c63;
+      --error: #a63d32;
+      --on-error: #ffffff;
+      --error-container: #f6e7e5;
+
+      /* Semantic */
+      --positive: #4f6b53;
+      --positive-container: #e3ebe2;
+      --warning: #8f6424;
+      --warning-container: #f5efe4;
+      --focus: var(--primary);
+
+      /* Data series */
+      --data-1: #3c5a6e;
+      --data-2: #5f7c63;
+      --data-3: #a8694a;
+      --data-4: #8a7a68;
+      --data-context: #c3cac6;
+
+      /* Fonts */
+      --font-headline: 'Noto Sans Arabic', sans-serif;
+      --font-body: 'Noto Sans Arabic', sans-serif;
+      --font-label: 'Noto Sans Arabic', sans-serif;
+      --font-quran: 'Amiri', 'Noto Sans Arabic', serif;
+
+      /* Shape */
+      --rounded: 0.375rem;
+      --rounded-lg: 0.5rem;
+      --rounded-full: 9999px;
+
+      /* Style effects */
+      --hairline: 1px solid var(--outline-variant);
+      --hairline-control: 1px solid var(--outline);
+      --elevation: none;
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(2rem, 1.4rem + 2.4vw, 3.125rem);
+      --headline-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.05rem);
+      --subhead-size: clamp(1.125rem, 1.04rem + 0.35vw, 1.35rem);
+      --body-size: clamp(1rem, 0.96rem + 0.2vw, 1.1rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 5.5rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    html, body { overflow-x: clip; margin: 0; padding: 0; }
+    header { position: static !important; }
+
+    body {
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-shell {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: var(--space-xl) var(--space-lg) var(--space-3xl);
+    }
+    .page-shell * { min-width: 0; }
+
+    /* Haven Typography */
+    .label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      letter-spacing: 0;
+      text-transform: none;
+      color: var(--on-surface-variant);
+      display: inline-block;
+    }
+
+    .headline {
+      font-family: var(--font-headline);
+      font-weight: 400;
+      font-size: var(--headline-size);
+      line-height: 1.25;
+      letter-spacing: 0;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-sm);
+    }
+    .headline strong {
+      font-weight: 600;
+    }
+
+    .display-title {
+      font-family: var(--font-headline);
+      font-weight: 400;
+      font-size: var(--display-size);
+      line-height: 1.2;
+      letter-spacing: 0;
+      color: var(--on-surface);
+      margin: var(--space-sm) 0 var(--space-md);
+    }
+    .display-title strong {
+      font-weight: 600;
+    }
+
+    .subhead {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: var(--subhead-size);
+      line-height: 1.35;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-sm);
+    }
+
+    .caption-sage {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: var(--label-size);
+      color: var(--secondary);
+      margin: var(--space-xs) 0 0;
+    }
+
+    .prose {
+      max-width: 65ch;
+      margin: 0 0 var(--space-md);
+      color: var(--on-surface);
+    }
+    .prose-muted {
+      max-width: 65ch;
+      margin: 0 0 var(--space-md);
+      color: var(--on-surface-variant);
+    }
+
+    /* Haven Panels */
+    .panel {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--elevation);
+      padding: var(--space-lg);
+    }
+
+    .panel-compact {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--elevation);
+      padding: var(--space-md) var(--space-lg);
+    }
+
+    /* Section Rhythm */
+    .section + .section {
+      border-top: var(--hairline);
+      padding-top: var(--space-2xl);
+      margin-top: var(--space-2xl);
+    }
+
+    /* Tags & Badges */
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background: var(--surface-container);
+      color: var(--secondary);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      padding: 0.25rem 0.75rem;
+      border-radius: var(--rounded-full);
+      border: none;
+    }
+
+    .tag-slate {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    .tag-brick {
+      background: var(--error-container);
+      color: var(--error);
+    }
+
+    .tag-warning {
+      background: var(--warning-container);
+      color: var(--warning);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: 0.5rem 1.125rem;
+      border-radius: var(--rounded);
+      font-weight: 500;
+      font-size: 0.9375rem;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out),
+                  color var(--dur-micro) var(--ease-out),
+                  border-color var(--dur-micro) var(--ease-out);
+      box-shadow: var(--elevation);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      border: 1px solid var(--primary);
+    }
+    .btn-primary:hover {
+      background: var(--on-primary-container);
+      border-color: var(--on-primary-container);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--on-surface);
+      border: var(--hairline-control);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-container-high);
+    }
+    .btn-secondary[aria-pressed="true"] {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--primary);
+    }
+
+    /* Top Index Navigation (Jump Links) */
+    .lesson-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs) var(--space-lg);
+      border-top: var(--hairline);
+      border-bottom: var(--hairline);
+      padding: var(--space-sm) 0;
+      margin: var(--space-lg) 0 var(--space-xl);
+    }
+
+    .lesson-nav a {
+      color: var(--on-surface-variant);
+      text-decoration: none;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      padding: 0.5rem 0;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      border-bottom: 2px solid transparent;
+      transition: color var(--dur-micro) var(--ease-out),
+                  border-color var(--dur-micro) var(--ease-out);
+    }
+    .lesson-nav a:hover {
+      color: var(--primary);
+      border-bottom-color: var(--primary);
+    }
+
+    /* Hero Asymmetric Grid */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+
+    .objectives-details {
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      background: var(--surface-container-low);
+      padding: var(--space-md) var(--space-lg);
+    }
+    .objectives-details summary {
+      cursor: pointer;
+      font-weight: 500;
+      color: var(--primary);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 36px;
+    }
+    .objectives-details summary::-webkit-details-marker { display: none; }
+    .objectives-list {
+      margin: var(--space-md) 0 0;
+      padding-inline-start: 1.25rem;
+      color: var(--on-surface-variant);
+      font-size: 0.95rem;
+    }
+    .objectives-list li + li {
+      margin-top: var(--space-xs);
+    }
+
+    /* Quran & Hadith Block */
+    .scripture-block {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-inline-start: 3px solid var(--primary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      margin: var(--space-md) 0;
+    }
+    .scripture-text {
+      font-family: var(--font-quran);
+      font-size: clamp(1.15rem, 1.05rem + 0.4vw, 1.35rem);
+      line-height: 1.95;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-xs);
+    }
+    .scripture-source {
+      font-size: var(--label-size);
+      color: var(--secondary);
+      font-weight: 500;
+    }
+
+    /* Callout / Illumination Box */
+    .illumination {
+      background: var(--surface-container);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      margin-top: var(--space-lg);
+    }
+    .illumination-title {
+      font-weight: 600;
+      color: var(--secondary);
+      font-size: 0.95rem;
+      margin: 0 0 var(--space-xs);
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .illumination p {
+      margin: 0;
+      color: var(--on-surface);
+      font-size: 0.96rem;
+    }
+
+    /* Cards & Adaptive Grid */
+    .two-col-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .three-col-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .key-figure-val {
+      font-size: clamp(1.75rem, 1.4rem + 1vw, 2.25rem);
+      font-weight: 600;
+      color: var(--primary);
+      line-height: 1.15;
+      margin: var(--space-xs) 0;
+    }
+
+    /* Wisdom Numbered List */
+    .wisdom-card {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .step-index {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: var(--rounded);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-weight: 600;
+      font-size: 0.875rem;
+    }
+
+    /* ======================================================
+       INTERACTIVE TREE DIAGRAM (المخطط الشجري التفاعلي)
+       ====================================================== */
+    .tree-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .tree-workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    .tree-canvas {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+
+    .tree-root-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .tree-node-btn {
+      background: var(--surface-container-low);
+      border: var(--hairline-control);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      padding: 0.55rem 0.9rem;
+      min-height: 44px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-align: right;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      width: 100%;
+      transition: background-color var(--dur-micro) var(--ease-out),
+                  border-color var(--dur-micro) var(--ease-out),
+                  color var(--dur-micro) var(--ease-out);
+    }
+    .tree-node-btn:hover {
+      background: var(--surface-container-high);
+    }
+    .tree-node-btn.is-active {
+      background: var(--primary-container);
+      border-color: var(--primary);
+      color: var(--on-primary-container);
+      font-weight: 600;
+    }
+
+    .tree-node-root {
+      width: auto;
+      min-width: 220px;
+      justify-content: center;
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+      font-weight: 600;
+      text-align: center;
+    }
+    .tree-node-root:hover {
+      background: var(--on-primary-container);
+    }
+    .tree-node-root.is-active {
+      background: var(--on-primary-container);
+      color: var(--on-primary);
+      border-color: var(--on-primary-container);
+    }
+
+    .tree-stem-v {
+      width: 1px;
+      height: 20px;
+      background: var(--outline);
+      margin: 0 auto;
+    }
+
+    .tree-branches-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-lg);
+      width: 100%;
+      border-top: 1px solid var(--outline);
+      padding-top: var(--space-md);
+      position: relative;
+    }
+    .tree-branches-grid.single-col {
+      grid-template-columns: 1fr;
+    }
+
+    .tree-branch-col {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .tree-branch-col[hidden] {
+      display: none;
+    }
+
+    .tree-sublist {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      padding-inline-start: var(--space-md);
+      border-inline-start: 1px solid var(--outline);
+      margin-inline-start: var(--space-sm);
+    }
+
+    .tree-leaf-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      padding-inline-start: var(--space-md);
+      border-inline-start: 1px dashed var(--outline);
+      margin-inline-start: var(--space-sm);
+      margin-top: var(--space-xs);
+    }
+
+    .tree-leaf-btn {
+      font-size: 0.86rem;
+      font-weight: 400;
+      padding: 0.45rem 0.75rem;
+      min-height: 44px;
+      border-color: var(--outline-variant);
+    }
+
+    .tree-inspector {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      position: sticky;
+      top: var(--space-lg);
+    }
+    .tree-inspector-list {
+      margin: var(--space-sm) 0 var(--space-md);
+      padding-inline-start: 1.25rem;
+      color: var(--on-surface);
+      font-size: 0.94rem;
+    }
+    .tree-inspector-list li + li {
+      margin-top: 0.35rem;
+    }
+    .inspector-meta {
+      border-top: var(--hairline);
+      padding-top: var(--space-sm);
+      margin-top: var(--space-md);
+      font-size: 0.9rem;
+      color: var(--on-surface-variant);
+    }
+
+    /* Permanent Prohibitions Sub-sections */
+    .category-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+
+    .item-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .item-card {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+    }
+    .item-card-title {
+      font-weight: 600;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-xs);
+      font-size: 1rem;
+    }
+    .item-card-desc {
+      margin: 0;
+      color: var(--on-surface-variant);
+      font-size: 0.93rem;
+    }
+
+    /* Kinship Visual Map */
+    .kinship-map {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      margin-top: var(--space-lg);
+    }
+    .kinship-tiers {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+    .kinship-tier {
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      background: var(--background);
+    }
+    .kinship-tier.is-permitted {
+      background: var(--surface-container);
+      border-color: var(--secondary);
+    }
+
+    /* Two Golden Rules Comparison */
+    .rule-compare {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-md);
+      margin: var(--space-lg) 0;
+    }
+    .rule-box {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-inline-start: 3px solid var(--primary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+    }
+    .rule-box.is-sage {
+      border-inline-start-color: var(--secondary);
+    }
+
+    /* Tables (Haven: no vertical lines, hairlines between rows) */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+    }
+    table.haven-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: right;
+      font-size: 0.95rem;
+    }
+    .haven-table th {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      padding: 0.875rem 1rem;
+      border-bottom: var(--hairline);
+      background: var(--background);
+    }
+    .haven-table td {
+      padding: 0.875rem 1rem;
+      border-bottom: var(--hairline);
+      vertical-align: top;
+      color: var(--on-surface);
+    }
+    .haven-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+    .haven-table tbody tr:hover {
+      background: var(--surface-container-high);
+    }
+
+    /* Interactive Ruling Checker */
+    .checker-shell {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .case-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .case-btn {
+      width: 100%;
+      text-align: right;
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: 0.65rem 0.9rem;
+      min-height: 44px;
+      cursor: pointer;
+      color: var(--on-surface);
+      font-size: 0.93rem;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      transition: background-color var(--dur-micro) var(--ease-out),
+                  border-color var(--dur-micro) var(--ease-out);
+    }
+    .case-btn:hover {
+      background: var(--surface-container-high);
+    }
+    .case-btn.is-active {
+      background: var(--primary-container);
+      border-color: var(--primary);
+      color: var(--on-primary-container);
+    }
+
+    .guess-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin: var(--space-md) 0;
+    }
+
+    .ruling-feedback {
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      margin-top: var(--space-md);
+      background: var(--background);
+    }
+    .ruling-feedback.is-correct {
+      background: var(--positive-container);
+      border-color: var(--secondary);
+    }
+    .ruling-feedback.is-wrong {
+      background: var(--error-container);
+      border-color: var(--error);
+    }
+
+    /* Self-Check Quiz */
+    .quiz-item {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      margin-bottom: var(--space-md);
+    }
+    .quiz-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-sm);
+      margin-top: var(--space-md);
+    }
+    .quiz-opt-btn {
+      background: var(--surface-container-low);
+      border: var(--hairline-control);
+      border-radius: var(--rounded);
+      min-height: 44px;
+      padding: 0.6rem 0.9rem;
+      text-align: right;
+      cursor: pointer;
+      color: var(--on-surface);
+      font-size: 0.93rem;
+      transition: background-color var(--dur-micro) var(--ease-out),
+                  border-color var(--dur-micro) var(--ease-out);
+    }
+    .quiz-opt-btn:hover:not(:disabled) {
+      background: var(--surface-container-high);
+    }
+    .quiz-opt-btn:disabled {
+      cursor: default;
+    }
+    .quiz-opt-btn.is-selected-right {
+      background: var(--positive-container);
+      border-color: var(--secondary);
+      color: var(--secondary);
+      font-weight: 600;
+    }
+    .quiz-opt-btn.is-selected-wrong {
+      background: var(--error-container);
+      border-color: var(--error);
+      color: var(--error);
+      font-weight: 600;
+    }
+    .quiz-explain {
+      margin-top: var(--space-sm);
+      font-size: 0.92rem;
+      color: var(--on-surface-variant);
+      padding-top: var(--space-sm);
+      border-top: var(--hairline);
+    }
+
+    .quiz-summary-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      margin-bottom: var(--space-lg);
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity var(--dur-long) var(--ease-out),
+                  transform var(--dur-long) var(--ease-out);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    footer {
+      border-top: var(--hairline);
+      margin-top: var(--space-2xl);
+      padding-top: var(--space-lg);
+      color: var(--on-surface-variant);
+      font-size: 0.875rem;
+    }
+
+    /* Mobile & Narrow Pane Breakpoints */
+    @media (max-width: 820px) {
+      .hero-grid,
+      .tree-workspace,
+      .checker-shell {
+        grid-template-columns: 1fr;
+      }
+      .tree-inspector {
+        position: static;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-shell {
+        padding: var(--space-md) var(--space-md) var(--space-2xl);
+      }
+      .tree-branches-grid {
+        grid-template-columns: 1fr;
+        border-top: none;
+        padding-top: 0;
+      }
+      .tree-stem-v {
+        height: 12px;
+      }
+      .panel, .panel-compact {
+        padding: var(--space-md);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+
+    <!-- =====================================================
+         1. الترويسة والمقدمة والأقسام الرئيسية
+         ===================================================== -->
+    <header class="section" id="intro">
+      <span class="label">التربية الإسلامية • الصف الحادي عشر • وحدة الفقه الإسلامي</span>
+      <h1 class="display-title">الدرس السابع عشر: <strong>المحرّمات من النساء</strong></h1>
+      <p class="caption-sage">دراسة فقهية منظّمة لأنواع التحريم المؤبّد والمؤقّت وحِكمه الشرعية</p>
+
+      <nav class="lesson-nav" aria-label="أقسام الدرس">
+        <a href="#intro">المقدمة والأقسام</a>
+        <a href="#tree-section">المخطط الشجري</a>
+        <a href="#wisdom">الحكمة من التحريم</a>
+        <a href="#permanent">المحرّمات مؤبّداً</a>
+        <a href="#temporary">المحرّمات مؤقّتاً</a>
+        <a href="#ruling-checker">فاحص الأحكام</a>
+        <a href="#quiz">التقويم الذاتي</a>
+      </nav>
+
+      <div class="hero-grid">
+        <div>
+          <p class="prose">
+            الزّواج هو الطريق الوحيد لإنشاء الأسرة، واستمرار النسل، وإشباع غرائز الإنسان الجنسية بالحلال.
+            ولا يحلّ الزّواج من أيّ امرأة؛ بل يُشترط ألّا يكون هناك مانع من إجراء عقد الزّواج، سواء أكان المانع هو
+            <strong>التحريم المؤبّد</strong> أم <strong>التحريم المؤقّت</strong>.
+          </p>
+
+          <details class="objectives-details">
+            <summary>
+              <span>أهداف الدرس المقرّرة</span>
+              <span class="label">اضغط للعرض</span>
+            </summary>
+            <ul class="objectives-list">
+              <li>بيان المقصود بالمحرّمات من النساء.</li>
+              <li>تعداد أسباب التحريم المؤبّد وأقسامها.</li>
+              <li>بيان حكمة تحريم الزّواج من بعض النساء.</li>
+              <li>ذكر أنواع المحرّمات حرمة مؤبّدة وحرمة مؤقّتة.</li>
+              <li>التدليل على تحريم الزّواج من بعض النساء من القرآن والسنة.</li>
+              <li>بيان حكم الزّواج من المحارم وضوابط بعض الصور المعاصرة.</li>
+            </ul>
+          </details>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="panel-compact">
+            <span class="tag tag-slate">القسم الأول</span>
+            <div class="key-figure-val">المحرّمات حرمة مؤبّدة</div>
+            <p class="prose-muted" style="margin-bottom:0;">
+              وهنّ من يحرم على الرجل أن يتزوجهنّ <strong>في جميع الأوقات</strong>، وله ثلاثة أسباب: القرابة (النسب)، والمصاهرة، والرضاع.
+            </p>
+          </div>
+          <div class="panel-compact">
+            <span class="tag">القسم الثاني</span>
+            <div class="key-figure-val" style="color: var(--secondary);">المحرّمات حرمة مؤقّتة</div>
+            <p class="prose-muted" style="margin-bottom:0;">
+              وهنّ من يحرم على الرجل أن يتزوجهنّ <strong>ما دام مانع التحريم قائماً</strong>، فإذا زال المانع حلّ الزواج منهنّ.
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================================
+         2. المخطط الشجري التفاعلي للدرس
+         ===================================================== -->
+    <section class="section reveal" id="tree-section">
+      <div class="category-header">
+        <div>
+          <span class="label">خريطة المفاهيم</span>
+          <h2 class="headline"><strong>المخطط الشجري</strong> للدرس</h2>
+        </div>
+        <div class="btn-group" role="group" aria-label="تصفية فروع المخطط">
+          <button type="button" class="btn btn-secondary" id="filter-all" aria-pressed="true" onclick="filterTree('all', this)">عرض المخطط كاملاً</button>
+          <button type="button" class="btn btn-secondary" id="filter-perm" aria-pressed="false" onclick="filterTree('perm', this)">فرع الحرمة المؤبّدة</button>
+          <button type="button" class="btn btn-secondary" id="filter-temp" aria-pressed="false" onclick="filterTree('temp', this)">فرع الحرمة المؤقّتة</button>
+        </div>
+      </div>
+      <p class="prose-muted">اضغط على أيّ عقدة في المخطط لعرض تعريفها وتفاصيلها وأمثلتها في اللوحة المجاورة.</p>
+
+      <div class="tree-workspace">
+        <div class="tree-canvas">
+          <div class="tree-root-wrap">
+            <button type="button" class="tree-node-btn tree-node-root is-active" data-node="root" onclick="selectTreeNode('root', this)">
+              المحرّمات من النساء
+            </button>
+            <div class="tree-stem-v" aria-hidden="true"></div>
+
+            <div class="tree-branches-grid" id="tree-grid">
+              <!-- الفرع الأيمن: حرمة مؤبدة -->
+              <div class="tree-branch-col" id="branch-perm">
+                <button type="button" class="tree-node-btn" data-node="perm" onclick="selectTreeNode('perm', this)">
+                  <span>١. المحرّمات حرمة مؤبّدة</span>
+                  <span class="tag tag-slate">٣ أسباب</span>
+                </button>
+
+                <div class="tree-sublist">
+                  <div>
+                    <button type="button" class="tree-node-btn" data-node="kinship" onclick="selectTreeNode('kinship', this)">
+                      <span>أ. القرابة (النسب)</span>
+                      <span class="label">٤ أصناف</span>
+                    </button>
+                    <div class="tree-leaf-group">
+                      <button type="button" class="tree-node-btn tree-leaf-btn" data-node="kinship_asc" onclick="selectTreeNode('kinship_asc', this)">أصول الرجل وإن علون (الأم، الجدة)</button>
+                      <button type="button" class="tree-node-btn tree-leaf-btn" data-node="kinship_desc" onclick="selectTreeNode('kinship_desc', this)">فروع الرجل وإن نزلن (البنت، الحفيدة)</button>
+                      <button type="button" class="tree-node-btn tree-leaf-btn" data-node="kinship_sib" onclick="selectTreeNode('kinship_sib', this)">فروع الأبوين (الأخت وبناتها، وبنات الأخ)</button>
+                      <button type="button" class="tree-node-btn tree-leaf-btn" data-node="kinship_aunt" onclick="selectTreeNode('kinship_aunt', this)">فروع الأجداد درجة أولى (العمّات والخالات)</button>
+                    </div>
+                  </div>
+
+                  <div>
+                    <button type="button" class="tree-node-btn" data-node="affinity" onclick="selectTreeNode('affinity', this)">
+                      <span>ب. المصاهرة</span>
+                      <span class="label">٤ أصناف</span>
+                    </button>
+                    <div class="tree-leaf-group">
+                      <button type="button" class="tree-node-btn tree-leaf-btn" data-node="aff_wife_asc" onclick="selectTreeNode('aff_wife_asc', this)">أصول الزوجة (تحرم بمجرّد العقد)</button>
+                      <button type="button" class="tree-node-btn tree-leaf-btn" data-node="aff_wife_desc" onclick="selectTreeNode('aff_wife_desc', this)">فروع الزوجة المدخول بها (الربائب)</button>
+                      <button type="button" class="tree-node-btn tree-leaf-btn" data-node="aff_son_wife" onclick="selectTreeNode('aff_son_wife', this)">زوجات الفروع (حليلة الابن وإن لم يدخل)</button>
+                      <button type="button" class="tree-node-btn tree-leaf-btn" data-node="aff_father_wife" onclick="selectTreeNode('aff_father_wife', this)">زوجات الأصول (زوجة الأب والجد)</button>
+                    </div>
+                  </div>
+
+                  <div>
+                    <button type="button" class="tree-node-btn" data-node="milk" onclick="selectTreeNode('milk', this)">
+                      <span>ج. الرّضاع</span>
+                      <span class="label">حولان</span>
+                    </button>
+                    <div class="tree-leaf-group">
+                      <button type="button" class="tree-node-btn tree-leaf-btn" data-node="milk_rule" onclick="selectTreeNode('milk_rule', this)">يحرم ما يحرم من النسب والمصاهرة</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- الفرع الأيسر: حرمة مؤقتة -->
+              <div class="tree-branch-col" id="branch-temp">
+                <button type="button" class="tree-node-btn" data-node="temp" onclick="selectTreeNode('temp', this)">
+                  <span>٢. المحرّمات حرمة مؤقّتة</span>
+                  <span class="tag">٥ حالات</span>
+                </button>
+
+                <div class="tree-sublist">
+                  <button type="button" class="tree-node-btn tree-leaf-btn" data-node="temp_combine" onclick="selectTreeNode('temp_combine', this)">١. الجمع بين المحارم (الأختين / المرأة وعمّتها أو خالتها)</button>
+                  <button type="button" class="tree-node-btn tree-leaf-btn" data-node="temp_married" onclick="selectTreeNode('temp_married', this)">٢. زوجة الغير ومعتدّته (طلاق أو وفاة)</button>
+                  <button type="button" class="tree-node-btn tree-leaf-btn" data-node="temp_three" onclick="selectTreeNode('temp_three', this)">٣. المطلّقة ثلاثاً</button>
+                  <button type="button" class="tree-node-btn tree-leaf-btn" data-node="temp_fifth" onclick="selectTreeNode('temp_fifth', this)">٤. الزّواج من خامسة وفي عصمته أربع</button>
+                  <button type="button" class="tree-node-btn tree-leaf-btn" data-node="temp_non_scriptural" onclick="selectTreeNode('temp_non_scriptural', this)">٥. من لا تدين بدين رباني (الوثنية، المجوسية، المرتدة)</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- لوحة التفاصيل المتجاورة -->
+        <aside class="tree-inspector" id="tree-inspector" aria-live="polite">
+          <span class="tag tag-slate" id="insp-badge">نظرة عامة</span>
+          <h3 class="subhead" id="insp-title" style="margin-top: var(--space-sm);">المحرّمات من النساء</h3>
+          <p class="prose-muted" id="insp-summary">
+            يشترط لصحة عقد الزواج ألّا يكون هناك مانع شرعي، وتنقسم المحرمات من النساء إلى قسمين رئيسيين: محرمات حرمة مؤبدة لا يحل الزواج بهن مطلقاً، ومحرمات حرمة مؤقتة يزول تحريمهن بزوال السبب.
+          </p>
+          <ul class="tree-inspector-list" id="insp-points">
+            <li>الحرمة المؤبّدة: ٣ أسباب (القرابة، المصاهرة، الرضاع).</li>
+            <li>الحرمة المؤقّتة: ٥ حالات مرتبطة بمانع قابل للزوال.</li>
+          </ul>
+          <div class="inspector-meta" id="insp-rule">
+            <strong>القاعدة:</strong> لا يصح عقد الزواج إذا قام أحد موانع التحريم المؤبد أو المؤقت.
+          </div>
+          <div style="margin-top: var(--space-md);">
+            <a href="#permanent" class="btn btn-secondary" id="insp-jump-link" style="text-decoration:none;">الانتقال إلى الشرح المفصّل</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         3. الحكمة من تحريم الزواج من المحرمات حرمة مؤبدة
+         ===================================================== -->
+    <section class="section reveal" id="wisdom">
+      <span class="label">مقاصد التشريع</span>
+      <h2 class="headline"><strong>الحِكْمَة من التحريم</strong> المؤبّد</h2>
+      <p class="prose-muted">
+        لم يشرّع الإسلام التحريم المؤبّد عبثاً، بل لحماية الفطرة الإنسانية والأسرة والمجتمع في ثلاثة جوانب أساسية:
+      </p>
+
+      <div class="three-col-grid">
+        <article class="wisdom-card">
+          <span class="step-index">١</span>
+          <h3 class="subhead" style="margin:0;">صيانة الفطرة السليمة</h3>
+          <p class="prose-muted" style="margin:0;">
+            تزوّج الإنسان من محارمه يخالف الفطرة السليمة التي فطر الله الناس عليها في العفة والاحترام الأسري.
+          </p>
+        </article>
+        <article class="wisdom-card">
+          <span class="step-index">٢</span>
+          <h3 class="subhead" style="margin:0;">حفظ صلة الأرحام</h3>
+          <p class="prose-muted" style="margin:0;">
+            يؤدّي الزّواج بالمحارم إلى ضعف الصّلة بين الأقارب وتقطيع الأرحام عند حدوث الخلافات الزوجية أو الطلاق.
+          </p>
+        </article>
+        <article class="wisdom-card">
+          <span class="step-index">٣</span>
+          <h3 class="subhead" style="margin:0;">قوة النسل وصحته</h3>
+          <p class="prose-muted" style="margin:0;">
+            تزوّج الأقارب المقربين بعضهم من بعض سببٌ في ضعف النسل وانتشار الأمراض الوراثية.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         4. المحرمات حرمة مؤبدة (النسب والمصاهرة والرضاع)
+         ===================================================== -->
+    <section class="section reveal" id="permanent">
+      <span class="label">القسم الأول</span>
+      <h2 class="headline"><strong>المحرّمات حرمة مؤبّدة</strong> (ثلاثة أسباب)</h2>
+      <p class="prose">
+        هنّ من يحرم على الرجل أن يتزوجهنّ في جميع الأوقات، وقد جمع القرآن الكريم أصولهنّ في آية واحدة جامعة:
+      </p>
+
+      <div class="scripture-block">
+        <p class="scripture-text">
+          ﴿حُرِّمَتْ عَلَيْكُمْ أُمَّهَاتُكُمْ وَبَنَاتُكُمْ وَأَخَوَاتُكُمْ وَعَمَّاتُكُمْ وَخَالَاتُكُمْ وَبَنَاتُ الْأَخِ وَبَنَاتُ الْأُخْتِ وَأُمَّهَاتُكُمُ اللَّاتِي أَرْضَعْنَكُمْ وَأَخَوَاتُكُم مِّنَ الرَّضَاعَةِ وَأُمَّهَاتُ نِسَائِكُمْ وَرَبَائِبُكُمُ اللَّاتِي فِي حُجُورِكُم مِّن نِّسَائِكُمُ اللَّاتِي دَخَلْتُم بِهِنَّ فَإِن لَّمْ تَكُونُوا دَخَلْتُم بِهِنَّ فَلَا جُنَاحَ عَلَيْكُمْ وَحَلَائِلُ أَبْنَائِكُمُ الَّذِينَ مِنْ أَصْلَابِكُمْ وَأَن تَجْمَعُوا بَيْنَ الْأُخْتَيْنِ إِلَّا مَا قَدْ سَلَفَ ۗ إِنَّ اللَّهَ كَانَ غَفُورًا رَّحِيمًا﴾
+        </p>
+        <div class="scripture-source">سورة النساء: الآية ٢٣</div>
+      </div>
+
+      <!-- أ. القرابة (النسب) -->
+      <div style="margin-top: var(--space-xl);" id="sec-kinship">
+        <div class="category-header">
+          <h3 class="subhead" style="color: var(--primary); margin:0;">١. المحرّمات بسبب القرابة (النسب)</h3>
+          <span class="tag tag-slate">أربعة أصناف</span>
+        </div>
+
+        <div class="item-grid">
+          <div class="item-card">
+            <h4 class="item-card-title">١) أصول الرجل من النساء وإن عَلَوْن</h4>
+            <p class="item-card-desc">تحرم عليه أمّه، وأمّ أمّه (جدته لأمه)، وأمّ أبيه (جدته لأبيه)... مهما علون.</p>
+          </div>
+          <div class="item-card">
+            <h4 class="item-card-title">٢) فروع الرجل من النساء وإن نَزَلْن</h4>
+            <p class="item-card-desc">تحرم عليه بنتُه، وبنتُ بنتِه، وبنتُ ابنِه... مهما نزلن.</p>
+          </div>
+          <div class="item-card">
+            <h4 class="item-card-title">٣) فروع الأبوين وإن نَزَلْن</h4>
+            <p class="item-card-desc">تحرم عليه أخواتُه (شقيقات أو لأب أو لأم)، وبناتُ أخواتِه، وبناتُ إخوتِه وإن نزلن.</p>
+          </div>
+          <div class="item-card">
+            <h4 class="item-card-title">٤) فروع أجداده من درجة واحدة</h4>
+            <p class="item-card-desc">تحرم عليه عمّاتُه، وخالاتُه، وعمّاتُ أبيه، وعمّاتُ أمّه، وخالاتُ أبيه، وخالاتُ أمّه.</p>
+          </div>
+        </div>
+
+        <div class="kinship-map">
+          <span class="label">توضيح حدود القرابة في درجة الأجداد</span>
+          <div class="kinship-tiers">
+            <div class="kinship-tier">
+              <strong>الدرجة الأولى من فروع الأجداد</strong>
+              <p class="prose-muted" style="margin: var(--space-xs) 0 0; font-size:0.9rem;">العمّة والخالة (ومثلهما عمّات وخالات الأب والأم) ← <strong>محرّمات</strong>.</p>
+            </div>
+            <div class="kinship-tier is-permitted">
+              <strong>الدرجة الثانية من فروع الأجداد</strong>
+              <p class="prose-muted" style="margin: var(--space-xs) 0 0; font-size:0.9rem;">بنت العمّ، وبنت العمّة، وبنت الخال، وبنت الخالة ← <strong>يحلّ الزواج بهنّ</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ب. المصاهرة -->
+      <div style="margin-top: var(--space-2xl);" id="sec-affinity">
+        <div class="category-header">
+          <h3 class="subhead" style="color: var(--primary); margin:0;">٢. المحرّمات بسبب المصاهرة</h3>
+          <span class="tag tag-slate">أربعة أصناف</span>
+        </div>
+
+        <div class="item-grid">
+          <div class="item-card">
+            <h4 class="item-card-title">١) أصول الزوجة</h4>
+            <p class="item-card-desc">تحرم على الرجل أمّ زوجته وجدّاتها <strong>بمجرّد العقد</strong> عليها، سواء دخل بها أم لا.</p>
+          </div>
+          <div class="item-card">
+            <h4 class="item-card-title">٢) فروع الزوجة المدخول بها</h4>
+            <p class="item-card-desc">تحرم بنات زوجته وبنات بناتها وبنات أبنائها <strong>إذا دخل بالأم</strong>، سواء بقيت في عصمته أو طلّقها أو ماتت.</p>
+          </div>
+          <div class="item-card">
+            <h4 class="item-card-title">٣) زوجات فروعه</h4>
+            <p class="item-card-desc">تحرم زوجة ابنه (وإن لم يدخل بها)، وزوجة ابن ابنه، وزوجة ابن بنته.</p>
+          </div>
+          <div class="item-card">
+            <h4 class="item-card-title">٤) زوجات أصوله</h4>
+            <p class="item-card-desc">تحرم زوجة أبيه، وزوجة جدّه لأبيه، وزوجة جدّه لأمّه، وإن لم يدخل بها.</p>
+          </div>
+        </div>
+
+        <div class="rule-compare">
+          <div class="rule-box">
+            <span class="label">القاعدة الفقهية الأولى</span>
+            <p style="margin: var(--space-xs) 0 0; font-weight:600;">العقد على البنات يحرّم الأمهات</p>
+            <p class="prose-muted" style="margin: var(--space-xs) 0 0; font-size:0.92rem;">بمجرّد العقد الصحيح على الزوجة، تحرم أمّها وجدّاتها على الزوج حرمة مؤبّدة وإن طلّقها قبل الدخول.</p>
+          </div>
+          <div class="rule-box is-sage">
+            <span class="label">القاعدة الفقهية الثانية</span>
+            <p style="margin: var(--space-xs) 0 0; font-weight:600;">الدخول بالأمهات يحرّم البنات</p>
+            <p class="prose-muted" style="margin: var(--space-xs) 0 0; font-size:0.92rem;">لا تحرم ابنة الزوجة (الربيبة) بمجرّد العقد، بل لا بدّ من الدخول بأمّها؛ فإن طلّق الأم قبل الدخول حلّت له ابنتها.</p>
+          </div>
+        </div>
+
+        <div class="scripture-block">
+          <p class="scripture-text">
+            ﴿وَلَا تَنكِحُوا مَا نَكَحَ آبَاؤُكُم مِّنَ النِّسَاءِ إِلَّا مَا قَدْ سَلَفَ ۚ إِنَّهُ كَانَ فَاحِشَةً وَمَقْتًا وَسَاءَ سَبِيلًا﴾
+          </p>
+          <div class="scripture-source">سورة النساء: الآية ٢٢ — في تحريم زوجات الآباء والأجداد</div>
+        </div>
+
+        <div class="two-col-grid" style="margin-top: var(--space-md);">
+          <div class="illumination" style="margin-top:0;">
+            <p class="illumination-title">إضاءة: زواج المَقْت في الجاهلية</p>
+            <p>
+              هو أن يتزوّج الرجل امرأة أبيه إن لم تكن أمّه، ويحرمها من المهر، أو يزوّجها من شاء ويأكل مهرها، أو يمنعها من الزواج حتى تموت ثم يرثها. وقد كان منتشراً عند العرب في الجاهلية فأبطله الإسلام وحرّمه.
+            </p>
+          </div>
+          <div class="illumination" style="margin-top:0;">
+            <p class="illumination-title">حِكْمَة التحريم بالمصاهرة وتخصيص الأبناء من الأصلاب</p>
+            <p>
+              إذا تزوّج الرجل من عشيرة صار كأحد أفرادها، وتجدّدت في نفسه مودّة لهم، فتصبح أمّ الزوجة كأمّه، وليس من المعقول أن تصير الأمّ أو الجدّة ضرّة لبنتها. كما خصّ القرآن زوجات الأبناء بـ ﴿الَّذِينَ مِنْ أَصْلَابِكُمْ﴾ إبطالاً لأحكام التبنّي.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ج. الرضاع -->
+      <div style="margin-top: var(--space-2xl);" id="sec-milk">
+        <div class="category-header">
+          <h3 class="subhead" style="color: var(--primary); margin:0;">٣. المحرّمات بسبب الرّضاع</h3>
+          <span class="tag tag-slate">ما يحرم من النسب والمصاهرة</span>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="panel">
+            <h4 class="item-card-title">القاعدة الجامعة في الرّضاع</h4>
+            <p class="prose-muted">
+              يحرم من الرّضاع ما يحرم من النسب، وما يحرم من المصاهرة؛ فيحرم على الرجل: أصوله، وفروعه، وفروع أبويه، وفروع أجداده، وفروع زوجته من الرّضاعة وأصولها، وزوجات فروعه، وزوجات أصوله من الرّضاع.
+            </p>
+            <div class="scripture-block" style="margin-bottom:0;">
+              <p class="scripture-text" style="font-size:1.12rem;">
+                «الرَّضَاعُ مَا أَنْبَتَ اللَّحْمَ، وَأَنْشَزَ العَظْمَ»
+              </p>
+              <div class="scripture-source">مصنّف ابن أبي شيبة — في اشتراط سنّ الرّضاع المحرّم</div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h4 class="item-card-title">شرط السّن وحكمة التحريم</h4>
+            <p class="prose-muted">
+              <strong>أتعلم:</strong> الرّضاع المحرّم هو ما كان في <strong>سنّ الحولين</strong> (أي خلال سنتين من عُمُر الطفل)، لأن اللبن في هذه المرحلة هو ما يبني جسم الرضيع.
+            </p>
+            <div class="illumination">
+              <p class="illumination-title">إضاءة: الحكمة من التحريم بالرضاع</p>
+              <p>
+                من رحمته تعالى أن وسّع دائرة التحريم بإلحاق التحريم بالرّضاع بالتحريم بالقرابة؛ لأنّ بدن الرّضيع يتكوّن من لبن المُرضِع، فيرث منها طباعها وأخلاقها.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         5. المحرمات حرمة مؤقتة (خمسة أصناف)
+         ===================================================== -->
+    <section class="section reveal" id="temporary">
+      <span class="label">القسم الثاني</span>
+      <h2 class="headline"><strong>المحرّمات حرمة مؤقّتة</strong> (خمسة أصناف)</h2>
+      <p class="prose">
+        هنّ من يحرم على الرجل أن يتزوجهنّ ما دام مانع التحريم قائماً؛ فإذا زال المانع حلّ الزواج منهنّ. والجدول الآتي يلخّص الأصناف الخمسة وشروط زوال المانع لكل منها:
+      </p>
+
+      <div class="table-wrap">
+        <table class="haven-table">
+          <thead>
+            <tr>
+              <th style="width: 20%;">الصّنف</th>
+              <th style="width: 45%;">التفصيل والدليل الشرعي</th>
+              <th style="width: 35%;">متى يزول المانع؟</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>١. الجمع بين المحارم</strong></td>
+              <td>
+                يحرم الجمع في العصمة بين الأختين، وبين المرأة وعمّتها، وبين المرأة وخالتها. قال ﷺ: «لَا يُجْمَعُ بَيْنَ المَرْأَةِ وَعَمَّتِهَا، وَلَا بَيْنَ المَرْأَةِ وَخَالَتِهَا» (صحيح البخاري).
+              </td>
+              <td>
+                إذا فارق الزوجة الأولى بطلاق وانتهت عدّتها، أو ماتت، جاز له الزواج بأختها أو عمّتها أو خالتها.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>٢. زوجة الغير ومعتدّته</strong></td>
+              <td>
+                سواء أكانت معتدّة من طلاق أم وفاة، فيحرم على الرجل التزوّج بزوجة غيره؛ رعايةً لحقّ الزوج ومنعاً لاختلاط الأنساب.
+              </td>
+              <td>
+                إذا طُلّقت طلاقاً بائناً أو مات زوجها وانتهت عدّتها الشرعية تماماً.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>٣. المطلّقة ثلاثاً</strong></td>
+              <td>
+                لا تحلّ لزوجها الأوّل بعد الطلقة الثالثة مباشرة؛ صيانةً للحياة الزوجية من التهاون بالطلاق.
+              </td>
+              <td>
+                أن تنكح زوجاً غيره نكاحاً صحيحاً دون اتفاق، ويتمّ الدخول بها دخولاً حقيقياً، ثم يطلّقها الثاني باختياره أو يموت عنها وتنتهي عدّتها؛ فيجوز للأوّل الرجوع إليها برضاها وعقد ومهر جديدين.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>٤. الزّواج من خامسة</strong></td>
+              <td>
+                يحرم على الرجل الذي في عصمته أربع زوجات أن يتزوّج بخامسة في الوقت نفسه.
+              </td>
+              <td>
+                حتى يفارق إحدى الزوجات الأربع بطلاقٍ ناجز أو وفاة وتنقضي عدّتها.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>٥. من لا تدين بدين ربانيّ</strong></td>
+              <td>
+                يحرم زواج المسلم من الوثنية، والمجوسية، والمرتدّة عن الإسلام.
+              </td>
+              <td>
+                إذا دخلت في الإسلام (أو تاب المرتدّ عن ردّته وعاد للإسلام).
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="illumination">
+        <p class="illumination-title">إضاءة: زواج نساء أهل الكتاب</p>
+        <p>
+          يحلّ للمسلم أن يتزوّج من نساء أهل الكتاب (اليهودية والنصرانية) شريطة أن يكنّ من <strong>المحصنات العفيفات غير المعاديات</strong>، وأن <strong>لا يؤدّي الزواج بهنّ إلى فتنة متحقّقة</strong>، لقوله تعالى: ﴿وَالْمُحْصَنَاتُ مِنَ الْمُؤْمِنَاتِ وَالْمُحْصَنَاتُ مِنَ الَّذِينَ أُوتُوا الْكِتَابَ مِن قَبْلِكُمْ﴾ (المائدة: ٥). أمّا المرأة المسلمة فيحرم عليها التزوّج بغير المسلم مهما كان دينه.
+        </p>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         6. فاحص الحكم الشرعي التفاعلي (تطبيق عملي)
+         ===================================================== -->
+    <section class="section reveal" id="ruling-checker">
+      <span class="label">تطبيق عملي</span>
+      <h2 class="headline"><strong>فاحص الحكم الشرعي</strong> للحالات الواقعية</h2>
+      <p class="prose-muted">
+        اختر حالة من القائمة على اليمين، وتوقّع حكمها أولاً (جائز / محرّم مؤبّداً / محرّم مؤقّتاً) ثم اعرض التعليل الفقهي وفق قواعد الدرس.
+      </p>
+
+      <div class="checker-shell">
+        <div class="case-list" id="case-list" role="listbox" aria-label="حالات فقهية تطبيقية"></div>
+
+        <div class="panel" id="case-detail-panel">
+          <span class="label" id="case-category-label">الحالة المختارة</span>
+          <h3 class="subhead" id="case-prompt" style="margin-top: var(--space-xs);"></h3>
+          <p class="prose-muted" id="case-context" style="margin-bottom: var(--space-sm);"></p>
+
+          <div>
+            <span class="label">توقّع الحكم الشرعي:</span>
+            <div class="guess-row" id="guess-buttons">
+              <button type="button" class="btn btn-secondary" onclick="checkCaseGuess('allowed')">جائز شرعاً</button>
+              <button type="button" class="btn btn-secondary" onclick="checkCaseGuess('perm')">محرّم حرمة مؤبّدة</button>
+              <button type="button" class="btn btn-secondary" onclick="checkCaseGuess('temp')">محرّم حرمة مؤقّتة</button>
+            </div>
+          </div>
+
+          <div class="ruling-feedback" id="case-feedback" hidden>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:var(--space-sm); flex-wrap:wrap;">
+              <strong id="case-verdict-title"></strong>
+              <span class="tag" id="case-verdict-badge"></span>
+            </div>
+            <p id="case-explanation" style="margin: var(--space-sm) 0 0; font-size:0.95rem;"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         7. تقويم الدرس التفاعلي (أسئلة الكتاب المدرسي)
+         ===================================================== -->
+    <section class="section reveal" id="quiz">
+      <div class="category-header">
+        <div>
+          <span class="label">التقويم الختامي</span>
+          <h2 class="headline"><strong>اختبر فهمك</strong> لأسئلة الكتاب</h2>
+        </div>
+        <button type="button" class="btn btn-secondary" id="reset-quiz-btn" onclick="resetQuiz(this)">إعادة الاختبار</button>
+      </div>
+
+      <div class="quiz-summary-bar">
+        <div>
+          <span class="label">النتيجة الحالية</span>
+          <div style="font-weight:600; color:var(--primary); font-size:1.1rem;" id="quiz-score-text">٠ من ٧ إجابات صحيحة</div>
+        </div>
+        <span class="caption-sage" style="margin:0;" id="quiz-progress-text">أجب عن الأسئلة أدناه للتحقق الفوري</span>
+      </div>
+
+      <div id="quiz-container"></div>
+    </section>
+
+    <footer>
+      <p style="margin:0;">
+        المصدر التعليمي: كتاب التربية الإسلامية — الصف الحادي عشر (الجزء الأول)، وزارة التربية والتعليم، الدرس السابع عشر: المحرّمات من النساء.
+      </p>
+    </footer>
+
+  </div>
+
+  <script>
+    const TREE_NODES = {
+      root: {
+        badge: `نظرة عامة`,
+        title: `المحرّمات من النساء`,
+        summary: `يشترط لصحة عقد الزواج ألّا يكون هناك مانع شرعي، وتنقسم المحرمات من النساء إلى قسمين رئيسيين: محرمات حرمة مؤبدة لا يحل الزواج بهن مطلقاً، ومحرمات حرمة مؤقتة يزول تحريمهن بزوال السبب.`,
+        points: [
+          `الحرمة المؤبّدة: ٣ أسباب (القرابة، المصاهرة، الرضاع).`,
+          `الحرمة المؤقّتة: ٥ حالات مرتبطة بمانع قابل للزوال.`
+        ],
+        rule: `القاعدة: لا يصح عقد الزواج إذا قام أحد موانع التحريم المؤبد أو المؤقت.`,
+        target: `#intro`
+      },
+      perm: {
+        badge: `القسم الأول • مؤبّد`,
+        title: `المحرّمات حرمة مؤبّدة`,
+        summary: `هنّ النساء اللاتي يحرم على الرجل أن يتزوجهنّ في جميع الأوقات ولا يزول هذا التحريم أبداً.`,
+        points: [
+          `الحكمة: صيانة الفطرة السليمة، حفظ صلة الأرحام، وقوة النسل وصحته.`,
+          `الأسباب ثلاثة: القرابة (النسب)، والمصاهرة، والرّضاع.`
+        ],
+        rule: `الدليل: سورة النساء، الآية ٢٣ ﴿حُرِّمَتْ عَلَيْكُمْ أُمَّهَاتُكُمْ...﴾.`,
+        target: `#permanent`
+      },
+      kinship: {
+        badge: `حرمة مؤبّدة • السبب ١`,
+        title: `المحرّمات بسبب القرابة (النسب)`,
+        summary: `تشمل أربعة أصناف من قرابة الدم والنسب المباشر للرجل، وتحريمهنّ ثابت في كل وقت.`,
+        points: [
+          `أصول الرجل وإن علون (الأم والجدات).`,
+          `فروع الرجل وإن نزلن (البنت وبنات الأبناء والبنات).`,
+          `فروع الأبوين وإن نزلن (الأخت وبناتها وبنات الأخ).`,
+          `فروع الأجداد من درجة واحدة (العمّات والخالات فقط).`
+        ],
+        rule: `تنبيه: بنات الأعمام والعمّات والأخوال والخالات لسن من المحرمات.`,
+        target: `#sec-kinship`
+      },
+      kinship_asc: {
+        badge: `النسب • صنف ١`,
+        title: `أصول الرجل من النساء وإن عَلَوْن`,
+        summary: `كل أنثى ينتمي إليها الرجل بولادة مباشرة أو غير مباشرة من جهة الأب أو الأم.`,
+        points: [
+          `الأم المباشرة.`,
+          `أمّ الأمّ (الجدة للأم) وأمّ أمّها وإن علت.`,
+          `أمّ الأب (الجدة للأب) وأمهاتها وإن علون.`
+        ],
+        rule: `التحريم مؤبّد باتفاق؛ لقوله تعالى: ﴿حُرِّمَتْ عَلَيْكُمْ أُمَّهَاتُكُمْ﴾.`,
+        target: `#sec-kinship`
+      },
+      kinship_desc: {
+        badge: `النسب • صنف ٢`,
+        title: `فروع الرجل من النساء وإن نَزَلْن`,
+        summary: `كل أنثى تتفرع عن الرجل من صلبه مباشرة أو بواسطة أولاده.`,
+        points: [
+          `البنت المباشرة.`,
+          `بنت البنت وإن نزلت.`,
+          `بنت الابن وإن نزلت.`
+        ],
+        rule: `التحريم مؤبّد؛ لقوله تعالى: ﴿وَبَنَاتُكُمْ﴾.`,
+        target: `#sec-kinship`
+      },
+      kinship_sib: {
+        badge: `النسب • صنف ٣`,
+        title: `فروع الأبوين وإن نَزَلْن`,
+        summary: `أخوات الرجل وفروعهنّ وفروع إخوته الذكور وإن نزلن.`,
+        points: [
+          `الأخت الشقيقة، والأخت لأب، والأخت لأم.`,
+          `بنات الإخوة وإن نزلن.`,
+          `بنات الأخوات وإن نزلن.`
+        ],
+        rule: `تحرم الأخت وبناتها وبنات الأخ مهما نزلن.`,
+        target: `#sec-kinship`
+      },
+      kinship_aunt: {
+        badge: `النسب • صنف ٤`,
+        title: `فروع الأجداد من درجة واحدة`,
+        summary: `أخوات الأصول (الأب والأم والأجداد والجدات)، وهنّ العمّات والخالات.`,
+        points: [
+          `العمّات (أخوات الأب) وعمّات الأب وعمّات الأم.`,
+          `الخالات (أخوات الأم) وخالات الأب وخالات الأم.`,
+          `تخرج الدرجة الثانية: بنات العمّ والعمّة والخال والخالة (يحلّ الزواج بهنّ).`
+        ],
+        rule: `المحرّم في الأجداد هو الدرجة الأولى فقط (العمّات والخالات).`,
+        target: `#sec-kinship`
+      },
+      affinity: {
+        badge: `حرمة مؤبّدة • السبب ٢`,
+        title: `المحرّمات بسبب المصاهرة`,
+        summary: `قرابة تنشأ عن عقد الزواج الصحيح، فتشيع المودة والاحترام بين عشيرتي الزوجين.`,
+        points: [
+          `أصول الزوجة (أمها وجدّاتها) بمجرّد العقد.`,
+          `فروع الزوجة (بناتها) بشرط الدخول بالأم.`,
+          `زوجات الفروع (حليلة الابن وابن الابن وابن البنت) بمجرّد العقد.`,
+          `زوجات الأصول (زوجة الأب والجد) بمجرّد العقد.`
+        ],
+        rule: `العقد على البنات يحرّم الأمهات، والدخول بالأمهات يحرّم البنات.`,
+        target: `#sec-affinity`
+      },
+      aff_wife_asc: {
+        badge: `المصاهرة • صنف ١`,
+        title: `أصول الزوجة (أمّها وجدّاتها)`,
+        summary: `تحرم أمّ الزوجة وجدّاتها على الرجل بمجرّد إبرام عقد الزواج الصحيح، سواء دخل بالزوجة أم طلّقها قبل الدخول.`,
+        points: [
+          `يكفي العقد الصحيح ولا يُشترط الدخول.`,
+          `تشمل أمّ الزوجة وجدّاتها لأمها وأبيها.`
+        ],
+        rule: `القاعدة: «العقد على البنات يحرّم الأمهات».`,
+        target: `#sec-affinity`
+      },
+      aff_wife_desc: {
+        badge: `المصاهرة • صنف ٢`,
+        title: `فروع الزوجة المدخول بها (الربائب)`,
+        summary: `بنات الزوجة وبنات بناتها وبنات أبنائها يحرمن حرمة مؤبّدة بشرط أن يكون الرجل قد دخل بالزوجة.`,
+        points: [
+          `إذا دخل بالزوجة: حرُمت ابنتها أبداً حتى لو طلّق الأم أو ماتت.`,
+          `إذا طلّق الأم قبل الدخول: لا تحرم ابنتها.`
+        ],
+        rule: `القاعدة: «الدخول بالأمهات يحرّم البنات».`,
+        target: `#sec-affinity`
+      },
+      aff_son_wife: {
+        badge: `المصاهرة • صنف ٣`,
+        title: `زوجات الفروع (حلائل الأبناء)`,
+        summary: `زوجة الابن، وزوجة ابن الابن، وزوجة ابن البنت يحرمن على الأب والجد بمجرّد عقد الابن عليهنّ.`,
+        points: [
+          `تحرم بمجرّد عقد الابن وإن لم يدخل بها.`,
+          `المقصود الابن الحقيقي (من صلبه) لا المتبنّى.`
+        ],
+        rule: `قوله تعالى: ﴿وَحَلَائِلُ أَبْنَائِكُمُ الَّذِينَ مِنْ أَصْلَابِكُمْ﴾.`,
+        target: `#sec-affinity`
+      },
+      aff_father_wife: {
+        badge: `المصاهرة • صنف ٤`,
+        title: `زوجات الأصول (زوجة الأب والجد)`,
+        summary: `تحرم زوجة الأب، وزوجة الجد لأب أو لأم، على الابن بمجرّد عقد الأب أو الجد عليها.`,
+        points: [
+          `تشمل كل زوجة عقد عليها الأب أو الجد وإن لم يدخل بها.`,
+          `أبطل الإسلام بها «زواج المقت» الذي كان شائعاً في الجاهلية.`
+        ],
+        rule: `قوله تعالى: ﴿وَلَا تَنكِحُوا مَا نَكَحَ آبَاؤُكُم مِّنَ النِّسَاءِ﴾.`,
+        target: `#sec-affinity`
+      },
+      milk: {
+        badge: `حرمة مؤبّدة • السبب ٣`,
+        title: `المحرّمات بسبب الرّضاع`,
+        summary: `ألحق الإسلام الرضاع بالنسب والمصاهرة في التحريم؛ لأن بدن الرضيع يتكوّن من لبن المرضع فيرث طباعها وأخلاقها.`,
+        points: [
+          `تحرم الأمّ من الرضاع، والأخت من الرضاع، والعمّة والخالة من الرضاع، إلخ.`,
+          `يشترط أن يكون الرضاع خلال سنّ الحولين (السنتين الأوليين من عمر الطفل).`
+        ],
+        rule: `حديث: «الرَّضَاعُ مَا أَنْبَتَ اللَّحْمَ، وَأَنْشَزَ العَظْمَ».`,
+        target: `#sec-milk`
+      },
+      milk_rule: {
+        badge: `الرّضاع • الضابط`,
+        title: `القاعدة الجامعة وشرط الحولين`,
+        summary: `يحرم من الرضاع ما يحرم من النسب والمصاهرة إذا وقع الرضاع المحرّم في العامين الأولين من عمر الطفل.`,
+        points: [
+          `تشمل أصول وفروع المرضع وزوجها (صاحب اللبن).`,
+          `الرضاع بعد سنّ الحولين لا ينشر الحرمة.`
+        ],
+        rule: `أتعلم: الرضاع المحرّم ما كان في سنّ الحولين فقط.`,
+        target: `#sec-milk`
+      },
+      temp: {
+        badge: `القسم الثاني • مؤقّت`,
+        title: `المحرّمات حرمة مؤقّتة`,
+        summary: `هنّ النساء اللاتي يحرم الزواج بهنّ لوجود مانع عارض، فإذا زال ذلك المانع عاد الحلّ وصحّ الزواج.`,
+        points: [
+          `الجمع بين المحارم.`,
+          `زوجة الغير ومعتدّته.`,
+          `المطلّقة ثلاثاً.`,
+          `الزواج من خامسة، ومن لا تدين بدين رباني.`
+        ],
+        rule: `القاعدة: التحريم هنا يدور مع سببه وجوداً وعدماً.`,
+        target: `#temporary`
+      },
+      temp_combine: {
+        badge: `حرمة مؤقّتة • ١`,
+        title: `الجمع بين المحارم`,
+        summary: `يحرم على الرجل أن يجمع في عصمته بين أختين، أو بين المرأة وعمّتها، أو بين المرأة وخالتها؛ منعاً للقطيعة والعداوة بين القريبات.`,
+        points: [
+          `تزول الحرمة إذا فارق زوجته الأولى وانتهت عدّتها أو توفيت.`,
+          `العلة: صيانة أواصر الرحم بين الأختين أو العمة/الخالة وبنت أختها/أخيها.`
+        ],
+        rule: `حديث البخاري: «لا يُجمع بين المرأة وعمتها، ولا بين المرأة وخالتها».`,
+        target: `#temporary`
+      },
+      temp_married: {
+        badge: `حرمة مؤقّتة • ٢`,
+        title: `زوجة الغير ومعتدّته`,
+        summary: `لا يحلّ للرجل أن يتزوّج امرأة متزوّجة بغيره، ولا المعتدّة من طلاق (رجعي أو بائن) أو وفاة، رعايةً لحقّ الزوج ومنعاً لاختلاط الأنساب.`,
+        points: [
+          `تزول الحرمة بانتهاء العصمة الزوجية وانقضاء العدّة الشرعية كاملة.`,
+          `يشمل المنع التصرّف بالعقد أثناء العدة.`
+        ],
+        rule: `قوله تعالى: ﴿وَالْمُحْصَنَاتُ مِنَ النِّسَاءِ﴾.`,
+        target: `#temporary`
+      },
+      temp_three: {
+        badge: `حرمة مؤقّتة • ٣`,
+        title: `المطلّقة ثلاثاً`,
+        summary: `إذا طلّق الرجل زوجته ثلاث طلقات، لم تحلّ له مباشرة بعد انتهاء عدّتها.`,
+        points: [
+          `شروط حلّها للأوّل: زواجها من رجل آخر نكاحاً صحيحاً دون اتفاق.`,
+          `الدخول الحقيقي بها من الزوج الثاني.`,
+          `طلاقها باختيار الثاني أو وفاته وانتهاء عدتها، ثم تعود للأول برضاها وعقد ومهر جديدين.`
+        ],
+        rule: `التحريم المؤقّت هنا لحماية الأسرة من التسرع في إيقاع الطلاق.`,
+        target: `#temporary`
+      },
+      temp_fifth: {
+        badge: `حرمة مؤقّتة • ٤`,
+        title: `الزّواج من خامسة`,
+        summary: `لا يجوز للمسلم أن يجمع في عصمته أكثر من أربع زوجات في آن واحد.`,
+        points: [
+          `إذا كانت في عصمته أربع نساء، حرُمت عليه الخامسة حرمة مؤقتة.`,
+          `تزول الحرمة إذا فارق إحدى الأربع بطلاق ناجز أو وفاة وانقضت عدّتها.`
+        ],
+        rule: `الحدّ الأقصى للجمع في العصمة أربع زوجات.`,
+        target: `#temporary`
+      },
+      temp_non_scriptural: {
+        badge: `حرمة مؤقّتة • ٥`,
+        title: `من لا تدين بدين ربانيّ`,
+        summary: `يحرم زواج المسلم بالوثنية والمجوسية والمرتدّة عن الإسلام ما دامت على ذلك.`,
+        points: [
+          `يزول المانع إذا أسلمت.`,
+          `أمّا نساء أهل الكتاب (اليهودية والنصرانية) فيحللن بشروط: العفة، عدم المعاداة، وعدم تحقق فتنة.`,
+          `المسلمة لا يحلّ لها الزواج بغير المسلم مطلقاً.`
+        ],
+        rule: `تنبيه: التزويج بالوثنية حال كفرها عقد باطل.`,
+        target: `#temporary`
+      }
+    };
+
+    const CASES = [
+      {
+        id: `c1`,
+        category: `المصاهرة • العقد قبل الدخول`,
+        prompt: `عقد رجل على امرأة ثم طلّقها قبل أن يدخل بها، وأراد الزواج من ابنتها.`,
+        context: `أبرم العقد الصحيح على الأمّ، ولم يقع دخول حقيقي ثم حصلت الفرقة.`,
+        answer: `allowed`,
+        verdict: `جائز شرعاً`,
+        explanation: `فروع الزوجة (الربائب) إنما يحرمن بالدخول بأمّهنّ؛ أمّا إذا طلّق الأمّ قبل الدخول بها، فلا تحرم عليه ابنتها لقوله تعالى: ﴿فَإِن لَّمْ تَكُونُوا دَخَلْتُم بِهِنَّ فَلَا جُنَاحَ عَلَيْكُمْ﴾.`
+      },
+      {
+        id: `c2`,
+        category: `المصاهرة • العقد قبل الدخول`,
+        prompt: `عقد رجل على امرأة ولم يدخل بها بعد، ثم أراد الزواج من أمّها.`,
+        context: `حصلت الفرقة بعد العقد على البنت وقبل الدخول بها.`,
+        answer: `perm`,
+        verdict: `محرّم حرمة مؤبّدة`,
+        explanation: `أصول الزوجة (أمّها وجدّاتها) يحرمن بمجرّد العقد الصحيح على البنت، ولا يُشترط الدخول؛ وفق القاعدة: «العقد على البنات يحرّم الأمهات».`
+      },
+      {
+        id: `c3`,
+        category: `القرابة • درجة الأجداد`,
+        prompt: `أراد شابّ الزواج من ابنة عمّته أو ابنة خاله.`,
+        context: `قرابة من الدرجة الثانية من فروع الأجداد.`,
+        answer: `allowed`,
+        verdict: `جائز شرعاً`,
+        explanation: `المحرّم في فروع الأجداد هو الدرجة الأولى فقط (العمّات والخالات)؛ أمّا بنات العمّ والعمّة والخال والخالة فلسن من المحرّمات.`
+      },
+      {
+        id: `c4`,
+        category: `المصاهرة • زوجات الفروع`,
+        prompt: `توفّي الابن بعد أن عقد على زوجته وقبل أن يدخل بها، فأراد الأب الزواج من مطلّقته أو أرملته.`,
+        context: `عقد الابن عقداً صحيحاً ولم يدخل بزوجته ثم مات عنها.`,
+        answer: `perm`,
+        verdict: `محرّم حرمة مؤبّدة`,
+        explanation: `زوجات الفروع (حلائل الأبناء) يحرمن على الأب والجدّ بمجرّد عقد الابن عليهنّ وإن لم يدخل بهنّ.`
+      },
+      {
+        id: `c5`,
+        category: `الرّضاع • شرط السّن`,
+        prompt: `شرب طفل عمره أربع سنوات من لبن امرأة، فهل تصير بناتها أخوات له من الرضاعة؟`,
+        context: `الرضاعة وقعت بعد تجاوز الطفل عامين كاملين من عمره.`,
+        answer: `allowed`,
+        verdict: `جائز شرعاً (لا يثبت به التحريم)`,
+        explanation: `الرّضاع المحرّم هو ما كان في سنّ الحولين (السنتين الأوليين من عمر الطفل)؛ لحديث: «الرّضاع ما أنبت اللحم وأنشز العظم». فما بعد الحولين لا يُحرّم.`
+      },
+      {
+        id: `c6`,
+        category: `المحرّمات مؤقّتاً • الجمع`,
+        prompt: `رجل متزوّج ويريد أن يتزوّج خالة زوجته وهي ما زالت في عصمته.`,
+        context: `الزوجة الأولى قائمة في عصمة الزوج ولم تُطلّق.`,
+        answer: `temp`,
+        verdict: `محرّم حرمة مؤقّتة`,
+        explanation: `يحرم الجمع بين المرأة وخالتها أو عمّتها، أو بين الأختين؛ لقوله ﷺ: «لا يُجمع بين المرأة وعمتها، ولا بين المرأة وخالتها». ويزول التحريم إذا فارق الأولى وانتهت عدّتها.`
+      },
+      {
+        id: `c7`,
+        category: `المحرّمات مؤقّتاً • المطلّقة ثلاثاً`,
+        prompt: `طلّق رجل زوجته الطلقة الثالثة، ثم أراد إرجاعها بعقد ومهر جديدين دون أن تتزوج غيره.`,
+        context: `انتهت عدّة الطلقة الثالثة وتراضيا على العودة مباشرة.`,
+        answer: `temp`,
+        verdict: `محرّم حرمة مؤقّتة`,
+        explanation: `لا تحلّ المطلّقة ثلاثاً لزوجها الأوّل حتى تنكح زوجاً غيره نكاحاً صحيحاً دون اتفاق، ويدخل بها دخولاً حقيقياً، ثم يطلّقها باختياره أو يموت عنها وتنتهي عدّتها.`
+      },
+      {
+        id: `c8`,
+        category: `المحرّمات مؤقّتاً • أهل الكتاب`,
+        prompt: `مسلم يريد الزواج من امرأة نصرانية عفيفة غير معادية، ولا يُخشى من الزواج فتنة متحققة.`,
+        context: `تحقّقت جميع الضوابط الشرعية لزواج المسلم من كتابية.`,
+        answer: `allowed`,
+        verdict: `جائز شرعاً (بضوابطه)`,
+        explanation: `يحلّ للمسلم التزوّج من نساء أهل الكتاب (اليهودية والنصرانية) شريطة أن يكنّ محصنات عفيفات غير معاديات، وألّا يؤدّي الزواج بهنّ إلى فتنة متحقّقة.`
+      }
+    ];
+
+    const QUIZ_DATA = [
+      {
+        id: `q1`,
+        type: `صح أم خطأ (تقويم الكتاب)`,
+        question: `تزوّج رجل من ابنة امرأة عَقَدَ عليها، ولم يدخل بها — هل يجوز هذا الزواج؟`,
+        options: [`عبارة صحيحة (يجوز الزواج)`, `عبارة خاطئة (لا يجوز الزواج)`],
+        correctIndex: 0,
+        explanation: `يجوز؛ لأن بنات الزوجة (الربائب) لا يحرمن بمجرّد العقد، بل يُشترط الدخول بالأمّ.`
+      },
+      {
+        id: `q2`,
+        type: `صح أم خطأ (تقويم الكتاب)`,
+        question: `تزوّج رجل من امرأة كانت وثنية عند العقد، ثم دخلت في الإسلام — هل صحّ عقد زواجه عند العقد؟`,
+        options: [`صحّ العقد`, `عبارة خاطئة (لا يصحّ العقد حال وثنيتها)`],
+        correctIndex: 1,
+        explanation: `لا يصحّ الزواج من الوثنية حال كفرها لأنها لا تدين بدين رباني؛ بل يجب أن تسلم قبل إجراء العقد.`
+      },
+      {
+        id: `q3`,
+        type: `صح أم خطأ (تقويم الكتاب)`,
+        question: `حليلة الابن هي بنت الابن.`,
+        options: [`صح`, `خطأ`],
+        correctIndex: 1,
+        explanation: `خطأ؛ حليلة الابن هي زوجة الابن (وتحرم بالمصاهرة)، أمّا بنت الابن فهي من الفروع (وتحرم بالقرابة).`
+      },
+      {
+        id: `q4`,
+        type: `صح أم خطأ (تقويم الكتاب)`,
+        question: `تزوّج رجل من أمّ زوجته التي لم يدخل بها بعد — هل يصحّ هذا الزواج؟`,
+        options: [`صح (يجوز)`, `خطأ (يحرم حرمة مؤبّدة)`],
+        correctIndex: 1,
+        explanation: `خطأ؛ أمّ الزوجة تحرم بمجرّد العقد على ابنتها وإن لم يدخل بها (العقد على البنات يحرّم الأمهات).`
+      },
+      {
+        id: `q5`,
+        type: `اختيار من متعدد (تقويم الكتاب)`,
+        question: `من المحرّمات بسبب القرابة، من هي؟`,
+        options: [
+          `أصول الرجل من النساء وإن علون`,
+          `أصول الزوجة`,
+          `فروع الزوجة المدخول بها`,
+          `زوجات الفروع`
+        ],
+        correctIndex: 0,
+        explanation: `أصول الرجل من النساء وإن علون من المحرّمات بسبب القرابة (النسب)، أمّا البقية فبسبب المصاهرة.`
+      },
+      {
+        id: `q6`,
+        type: `اختيار من متعدد (تقويم الكتاب)`,
+        question: `ما المقصود بزواج المَقْت؟`,
+        options: [
+          `أن يتزوّج الرجل أمّ زوجته`,
+          `أن يتزوّج الرجل أخته من الرضاعة`,
+          `أن يتزوّج الرجل امرأة أبيه إن لم تكن أمّه`,
+          `أن يتزوّج الرجل ابنة عمّته`
+        ],
+        correctIndex: 2,
+        explanation: `زواج المقت هو أن يتزوّج الرجل امرأة أبيه إن لم تكن أمّه (مع هضم حقوقها)، وقد كان منتشراً في الجاهلية وحرّمه الإسلام.`
+      },
+      {
+        id: `q7`,
+        type: `اختيار من متعدد (تقويم الكتاب)`,
+        question: `متى تحلّ المطلّقة ثلاثاً لزوجها الأوّل؟`,
+        options: [
+          `حتى تنكح زوجاً غيره نكاحاً صحيحاً دون اتفاق ويتم الدخول بها دخولاً حقيقياً وتنتهي عدتها منه`,
+          `ترجع له مباشرة بعقد ومهر جديدين`,
+          `حتى تعقد على رجل آخر ويتم الانفصال بينهما دون دخول`,
+          `يحق للرجل إرجاعها ما دامت في العدّة`
+        ],
+        correctIndex: 0,
+        explanation: `لا بد من زواج صحيح من رجل آخر دون اتفاق، ودخول حقيقي، ثم فرقة باختياره أو وفاة وانقضاء عدة، ثم تعود للأول برضاها وعقد ومهر جديدين.`
+      }
+    ];
+
+    let activeCaseId = CASES[0].id;
+    const quizAnswers = {};
+
+    function selectTreeNode(nodeKey, btnEl) {
+      const data = TREE_NODES[nodeKey];
+      if (!data) return;
+
+      const allNodeBtns = document.querySelectorAll('.tree-node-btn');
+      for (let i = 0; i < allNodeBtns.length; i++) {
+        allNodeBtns[i].classList.remove('is-active');
+      }
+      if (btnEl) {
+        btnEl.classList.add('is-active');
+      }
+
+      const badge = document.getElementById('insp-badge');
+      const title = document.getElementById('insp-title');
+      const summary = document.getElementById('insp-summary');
+      const points = document.getElementById('insp-points');
+      const rule = document.getElementById('insp-rule');
+      const jump = document.getElementById('insp-jump-link');
+
+      if (badge) badge.textContent = data.badge;
+      if (title) title.textContent = data.title;
+      if (summary) summary.textContent = data.summary;
+      if (points) {
+        points.innerHTML = data.points.map(function (pt) {
+          return `<li>${pt}</li>`;
+        }).join('');
+      }
+      if (rule) {
+        rule.innerHTML = `<strong>الضابط الشرعي:</strong> ${data.rule}`;
+      }
+      if (jump) {
+        jump.setAttribute('href', data.target);
+      }
+    }
+
+    function filterTree(mode, clickedBtn) {
+      const filterBtns = [
+        document.getElementById('filter-all'),
+        document.getElementById('filter-perm'),
+        document.getElementById('filter-temp')
+      ];
+      for (let i = 0; i < filterBtns.length; i++) {
+        if (filterBtns[i]) {
+          filterBtns[i].setAttribute('aria-pressed', 'false');
+        }
+      }
+      if (clickedBtn) {
+        clickedBtn.setAttribute('aria-pressed', 'true');
+      }
+
+      const branchPerm = document.getElementById('branch-perm');
+      const branchTemp = document.getElementById('branch-temp');
+      const treeGrid = document.getElementById('tree-grid');
+      if (!branchPerm || !branchTemp || !treeGrid) return;
+
+      if (mode === 'all') {
+        branchPerm.hidden = false;
+        branchTemp.hidden = false;
+        treeGrid.classList.remove('single-col');
+      } else if (mode === 'perm') {
+        branchPerm.hidden = false;
+        branchTemp.hidden = true;
+        treeGrid.classList.add('single-col');
+        const permBtn = document.querySelector('[data-node="perm"]');
+        selectTreeNode('perm', permBtn);
+      } else if (mode === 'temp') {
+        branchPerm.hidden = true;
+        branchTemp.hidden = false;
+        treeGrid.classList.add('single-col');
+        const tempBtn = document.querySelector('[data-node="temp"]');
+        selectTreeNode('temp', tempBtn);
+      }
+    }
+
+    function renderCaseList() {
+      const container = document.getElementById('case-list');
+      if (!container) return;
+
+      container.innerHTML = CASES.map(function (c, idx) {
+        const activeClass = c.id === activeCaseId ? ` is-active` : ``;
+        return `<button type="button" class="case-btn${activeClass}" data-case-id="${c.id}" onclick="selectCase('${c.id}')">
+          <span>${idx + 1}. ${c.prompt}</span>
+        </button>`;
+      }).join('');
+    }
+
+    function selectCase(caseId) {
+      activeCaseId = caseId;
+      let found = null;
+      for (let i = 0; i < CASES.length; i++) {
+        if (CASES[i].id === caseId) {
+          found = CASES[i];
+          break;
+        }
+      }
+      if (!found) return;
+
+      const btns = document.querySelectorAll('.case-btn');
+      for (let i = 0; i < btns.length; i++) {
+        if (btns[i].getAttribute('data-case-id') === caseId) {
+          btns[i].classList.add('is-active');
+        } else {
+          btns[i].classList.remove('is-active');
+        }
+      }
+
+      const catEl = document.getElementById('case-category-label');
+      const promptEl = document.getElementById('case-prompt');
+      const ctxEl = document.getElementById('case-context');
+      const fbEl = document.getElementById('case-feedback');
+
+      if (catEl) catEl.textContent = found.category;
+      if (promptEl) promptEl.textContent = found.prompt;
+      if (ctxEl) ctxEl.textContent = found.context;
+      if (fbEl) {
+        fbEl.hidden = true;
+        fbEl.classList.remove('is-correct', 'is-wrong');
+      }
+    }
+
+    function checkCaseGuess(guess) {
+      let found = null;
+      for (let i = 0; i < CASES.length; i++) {
+        if (CASES[i].id === activeCaseId) {
+          found = CASES[i];
+          break;
+        }
+      }
+      if (!found) return;
+
+      const fbEl = document.getElementById('case-feedback');
+      const titleEl = document.getElementById('case-verdict-title');
+      const badgeEl = document.getElementById('case-verdict-badge');
+      const expEl = document.getElementById('case-explanation');
+      if (!fbEl || !titleEl || !badgeEl || !expEl) return;
+
+      const isRight = (guess === found.answer);
+      fbEl.hidden = false;
+      fbEl.classList.remove('is-correct', 'is-wrong');
+      fbEl.classList.add(isRight ? 'is-correct' : 'is-wrong');
+
+      titleEl.textContent = isRight ? `إجابة صحيحة` : `تأمّل في الحكم الصحيح`;
+      badgeEl.className = `tag`;
+      if (found.answer === 'perm') badgeEl.classList.add('tag-brick');
+      else if (found.answer === 'temp') badgeEl.classList.add('tag-warning');
+      badgeEl.textContent = found.verdict;
+
+      expEl.textContent = found.explanation;
+    }
+
+    function renderQuiz() {
+      const container = document.getElementById('quiz-container');
+      if (!container) return;
+
+      container.innerHTML = QUIZ_DATA.map(function (q, qIdx) {
+        const chosen = quizAnswers[q.id];
+        const answered = typeof chosen === 'number';
+
+        const optsHtml = q.options.map(function (opt, oIdx) {
+          let cls = `quiz-opt-btn`;
+          if (answered) {
+            if (oIdx === q.correctIndex) cls += ` is-selected-right`;
+            else if (oIdx === chosen) cls += ` is-selected-wrong`;
+          }
+          return `<button type="button" class="${cls}" ${answered ? 'disabled' : ''} onclick="answerQuiz('${q.id}', ${oIdx})">${opt}</button>`;
+        }).join('');
+
+        const explainHtml = answered
+          ? `<div class="quiz-explain"><strong>التوضيح:</strong> ${q.explanation}</div>`
+          : ``;
+
+        return `<article class="quiz-item">
+          <span class="label">سؤال ${qIdx + 1} • ${q.type}</span>
+          <h3 class="subhead" style="margin: var(--space-xs) 0 0; font-size:1.05rem;">${q.question}</h3>
+          <div class="quiz-options">${optsHtml}</div>
+          ${explainHtml}
+        </article>`;
+      }).join('');
+
+      updateQuizSummary();
+    }
+
+    function answerQuiz(qId, optIdx) {
+      if (typeof quizAnswers[qId] === 'number') return;
+      quizAnswers[qId] = optIdx;
+      renderQuiz();
+    }
+
+    function updateQuizSummary() {
+      const scoreEl = document.getElementById('quiz-score-text');
+      const progEl = document.getElementById('quiz-progress-text');
+      if (!scoreEl || !progEl) return;
+
+      let answeredCount = 0;
+      let correctCount = 0;
+      for (let i = 0; i < QUIZ_DATA.length; i++) {
+        const q = QUIZ_DATA[i];
+        if (typeof quizAnswers[q.id] === 'number') {
+          answeredCount++;
+          if (quizAnswers[q.id] === q.correctIndex) correctCount++;
+        }
+      }
+
+      scoreEl.textContent = `${correctCount} من ${QUIZ_DATA.length} إجابات صحيحة`;
+      if (answeredCount === 0) {
+        progEl.textContent = `أجب عن الأسئلة أدناه للتحقق الفوري`;
+      } else if (answeredCount < QUIZ_DATA.length) {
+        progEl.textContent = `أتممت ${answeredCount} من أصل ${QUIZ_DATA.length} أسئلة`;
+      } else {
+        progEl.textContent = `أحسنت! تمّ إتمام جميع أسئلة التقويم`;
+      }
+    }
+
+    function resetQuiz(btn) {
+      if (btn && btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = 'اضغط مجدداً لتأكيد الإعادة';
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = 'false';
+        btn.textContent = 'إعادة الاختبار';
+      }
+      const keys = Object.keys(quizAnswers);
+      for (let i = 0; i < keys.length; i++) {
+        delete quizAnswers[keys[i]];
+      }
+      renderQuiz();
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      renderCaseList();
+      selectCase(CASES[0].id);
+      renderQuiz();
+
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          for (let i = 0; i < entries.length; i++) {
+            if (entries[i].isIntersecting) {
+              entries[i].target.classList.add('is-visible');
+              observer.unobserve(entries[i].target);
+            }
+          }
+        }, { threshold: 0.08 });
+
+        for (let i = 0; i < revealEls.length; i++) {
+          observer.observe(revealEls[i]);
+        }
+      } else {
+        for (let i = 0; i < revealEls.length; i++) {
+          revealEls[i].classList.add('is-visible');
+        }
+      }
+    });
+  </script>
+</body>
+</html>
